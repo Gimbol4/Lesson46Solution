@@ -27,3 +27,17 @@
 // их сумма 1 + 2 + 4 + 8 + 16 + 32 + 64 + 127 + 254 + 508 + 1016 + 2032 + 4064 равна 8128.
 // 
 // И т.д.
+
+#include "logic.h"
+
+bool is_perfect_number(int num) {
+	int n = 0;
+	for (int i = num - 1; i > 0 ; i--)
+	{
+		if (num % i == 0) {
+			n = n + i;
+		}
+	}
+
+	return n == num;
+}

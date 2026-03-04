@@ -8,7 +8,7 @@
 int find_max_value(int array[DEFAULT_SIZE], int size)
 {
 	int max = array[0];
-	for (int i = 0; i < size; i++)
+	for (int i = 1; i < size; i++)
 	{
 		if (array[i] > max)
 		{
